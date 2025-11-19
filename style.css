@@ -1,0 +1,208 @@
+/* --- 步骤 1: 导入字体 (V12 版) --- */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap');
+
+/* --- 步骤 2: 基础和排版尺度 (V12 版) --- */
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: #FAF7F5;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #4A4A4A;
+    margin: 0;
+    padding: 1rem;
+}
+h1 {
+    font-size: 2.5rem;
+    font-weight: 900;
+    text-align: center;
+    color: #9B59B6;
+    margin-bottom: 0.5rem;
+}
+p {
+    text-align: center;
+    font-weight: 400;
+    color: #555;
+    font-size: 1rem;
+    margin-top: 0;
+}
+
+/* --- 主容器 (卡片) (V12 版) --- */
+.container {
+    max-width: 500px;
+    margin: 1rem auto;
+    padding: 1.5rem 2rem;
+    background: linear-gradient(135deg, #FDEEAB, #FBC7D4);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+}
+
+/* --- 同步按钮 (高亮) (V12 版) --- */
+.sync-area {
+    padding: 1rem 0;
+    margin-top: 1rem;
+    text-align: center;
+}
+#sync-button {
+    width: 90%;
+    padding: 1rem 0;
+    font-size: 1.125rem;
+    font-weight: 700;
+    background-color: #9B59B6; /* 紫色 */
+    color: white;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+#sync-button:hover {
+    background-color: #8E44AD;
+    transform: scale(1.02);
+}
+
+/* --- 备用输入区 (V12 版) --- */
+textarea {
+    width: 95%;
+    height: 60px;
+    margin-top: 1rem;
+    border: 1px solid #DFDFDF;
+    border-radius: 10px;
+    padding: 0.5rem;
+    font-family: 'Nunito', sans-serif;
+    font-size: 1rem;
+}
+#manual-save {
+    background-color: transparent;
+    border: 2px solid #9B59B6; /* 紫色描边 */
+    color: #9B59B6;
+    border-radius: 10px;
+    padding: 0.5rem 1rem;
+    margin-top: 0.5rem;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+/* --- 魔法卡片 (Modal) (V12 版) --- */
+.modal-backdrop {
+    display: none; position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+.modal-content {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 400px;
+}
+#clipboard-content {
+    background-color: #f8f8f8;
+    border: 1px solid #eee;
+    padding: 0.5rem;
+    max-height: 150px;
+    overflow-y: auto;
+}
+.modal-buttons {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+}
+button {
+    border: none;
+    border-radius: 10px;
+    padding: 0.75rem 1rem;
+    cursor: pointer;
+    font-weight: 700;
+}
+#modal-save { background-color: #34c759; color: white; }
+#modal-cancel {
+    background-color: transparent;
+    border: 2px solid #AAA;
+    color: #555;
+}
+
+/* --- 历史记录区 (V12 版) --- */
+.history-section {
+    margin-top: 2rem;
+}
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #FBC7D4; /* 粉色线 */
+    padding-bottom: 0.5rem;
+}
+.history-section h2 {
+    border-bottom: none;
+    padding-bottom: 0;
+    margin: 0;
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #9B59B6; /* 紫色 */
+}
+#history-container {
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 10px;
+    padding: 0.5rem 1rem;
+    margin-top: 1rem;
+    max-height: 300px;
+    overflow-y: auto;
+}
+#history-container p {
+    color: #4A4A4A;
+    text-align: left;
+    padding: 0.5rem 0;
+    border-bottom: 1px dashed #FBC7D4;
+    font-weight: 400;
+    word-break: break-all;
+    font-size: 1rem;
+}
+#history-container p:last-child {
+    border-bottom: none;
+}
+.loading-text {
+    color: #777;
+    font-style: italic;
+    text-align: center;
+}
+
+/* --- (V12 版) 美化新按钮 --- */
+
+/* “刷新”按钮的样式 */
+#refresh-button {
+    background-color: transparent;
+    border: 2px solid #9B59B6; /* 紫色描边 */
+    color: #9B59B6; /* 紫色文字 */
+    border-radius: 10px;
+    padding: 0.25rem 0.75rem;
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: all 0.2s;
+}
+#refresh-button:hover {
+    background-color: rgba(155, 89, 182, 0.1);
+}
+
+/* 删除按钮的样式 */
+.delete-button {
+    background-color: #9B59B6; /* 紫色背景 */
+    color: white; /* 白色文字 */
+    border: none;
+    border-radius: 8px;
+    padding: 0.25rem 0.5rem;
+    font-size: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: all 0.2s;
+}
+.delete-button:hover {
+    background-color: #8E44AD;
+}
+
+/* (这里没有 .icon-title 和 .icon-refresh 的样式) */

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>灵感捕手</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="icon.png">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>灵感捕手</h1>
+        <p>从B站/小红书/公众号复制，<br>然后回到这里，即可保存。</p>
+
+        <div class="sync-area">
+            <button id="sync-button">📥 同步剪贴板</button>
+        </div>
+
+        <textarea id="manual-input" placeholder="...或在此手动输入"></textarea>
+        <button id="manual-save">手动保存</button>
+
+        <div class="history-section">
+
+            <div class="history-header">
+                <h2>我的灵感</h2>
+                <button id="refresh-button"> 刷新</button>
+            </div>
+
+            <div id="history-container">
+                <p class="loading-text">正在从 Airtable 加载...</p>
+            </div>
+        </div>
+
+    </div> <div id="modal-backdrop" class="modal-backdrop">
+        <div class="modal-content">
+            <h3>捕捉到新灵感！</h3>
+            <pre id="clipboard-content"></pre>
+            <div class="modal-buttons">
+                <button id="modal-save">立刻保存</button>
+                <button id="modal-cancel">算了</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
