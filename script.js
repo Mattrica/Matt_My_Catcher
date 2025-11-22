@@ -5,7 +5,7 @@
  */
 
 // ⬇️⬇️⬇️ 请把你的 Google Web App URL 填在这里 ⬇️⬇️⬇️
-const GOOGLE_SCRIPT_URL = 'https://script.googleusercontent.com/macros/echo?user_content_key=AehSKLgRqlZyuoZbb5nUxhOh3FXRIlQqe2PXuxDmfKWjznWutZKuEzi1ycHKHxyuJT9_Qrp4ec7Furm5zgLxF1IoCpBhLu60EyycAVXee7koUm8Xv7lwlCkNOQ7dOIcbMJ1XguF8TP0-Cci-Q4bcNRQrNV51T1C9hPTrThIJrcT2Ls4boUrMqE4iD4e4vBaaTgqYhaD2EIkzUdRDdwqjuxMLZWNAXe5ybkTTRGlwplV1XCQ448UmfPywbHUtPEC18eivU5wMOrQO6dUFjjFm7m-K2YToBOvKjA&lib=MqFhx4FUOkb8YB8XnLb0Wcd_JTmCnSgwC';
+const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzg8uPYfV1uiVGv5HI4ocXCktPn6GWEIogUgaPMGuvIrrNbug2lCnpP6-Bro3MQ-jCo/exec';
 
 // 1. "同步"按钮
 const syncButton = document.getElementById('sync-button');
